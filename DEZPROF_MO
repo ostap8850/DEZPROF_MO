@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дезинсекция – защита от насекомых</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        header {
+            background: url('https://images.unsplash.com/photo-1581091215367-59ab5f95fcee?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #ff6600;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .features {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .feature {
+            flex: 1;
+            min-width: 250px;
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        form {
+            max-width: 400px;
+            margin: 20px auto;
+            background: #f5f5f5;
+            padding: 25px;
+            border-radius: 8px;
+        }
+        form input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            width: 100%;
+            padding: 12px;
+            background: #ff6600;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        form button:hover {
+            background: #e65500;
+        }
+        footer {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+        }
+        footer a {
+            color: #ff6600;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Дезинсекция в вашем городе</h1>
+    <p>Профессиональное уничтожение тараканов, клопов, муравьёв и других насекомых</p>
+    <a href="#contact" class="btn">Заказать обработку</a>
+</header>
+
+<section>
+    <h2>Наши услуги</h2>
+    <div class="features">
+        <div class="feature">
+            <h3>Тараканы</h3>
+            <p>Эффективное и безопасное уничтожение тараканов в квартирах, домах и офисах.</p>
+        </div>
+        <div class="feature">
+            <h3>Клопы</h3>
+            <p>Полная обработка помещений от клопов с гарантией результата.</p>
+        </div>
+        <div class="feature">
+            <h3>Муравьи и прочие насекомые</h3>
+            <p>Уничтожение муравьёв, блох, ос, мух и других вредителей.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Почему выбирают нас</h2>
+    <ul>
+        <li>Сертифицированные средства и безопасные методы</li>
+        <li>Гарантия на выполненные работы</li>
+        <li>Опыт более 10 лет</li>
+        <li>Работаем 24/7</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Оставьте заявку</h2>
+    <p>Наш специалист перезвонит вам в течение 15 минут</p>
+    
+    <form action="#" method="post">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <button type="submit">Отправить заявку</button>
+    </form>
+    
+    <p>Или звоните прямо сейчас: <a href="tel:+79998887766">+7 (999) 888-77-66</a></p>
+</section>
+
+<footer>
+    <p>© 2025 ДезСервис. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
